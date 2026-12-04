@@ -7,7 +7,7 @@
 
 <br>
 
-Self-contained tutorials for people learning AI, machine learning, and data science on their own. Every repository is a complete lesson: notebooks that run top to bottom from a clean environment, paired homework with hints and solutions, and a reference implementation you can extend.
+Self-contained and built for learning on your own. Every repository is a complete lesson: notebooks that run top to bottom from a clean environment, paired homework with hints and solutions, and a reference implementation you can extend.
 
 **New here? Begin with [START_HERE](https://github.com/ehcastroh-teach/START_HERE)** - suggested learning paths, the full index by track, and reference notes on building with AI agents.
 
