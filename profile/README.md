@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="images/ehcastroh_teach_banner_hero.png" alt="ehcastroh-teach: open-source lessons on AI, Machine Learning, and Data Science" width="800"/>
+  <img src="images/ehcastroh_teach_banner_hero.png" alt="ehcastroh-teach: open-source lessons on AI, machine learning, data science and engineering" width="800"/>
+
+**Open-Source Lessons on AI, Machine Learning, Data Science and Engineering**
+
 </div>
 
 <br>
