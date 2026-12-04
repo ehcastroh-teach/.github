@@ -12,7 +12,7 @@ Self-contained tutorials for people learning AI, machine learning, and data scie
 
 ### What every repository gives you
 
-| | |
+| Step | What you get |
 |:---|:---|
 | **Read** | A README with learning objectives, prerequisites, a file dictionary, and a suggested reading order |
 | **Run** | Numbered lesson notebooks that execute end to end, with pinned dependencies |
@@ -23,22 +23,22 @@ Self-contained tutorials for people learning AI, machine learning, and data scie
 
 ### Suggested paths
 
-**New to Python data work**
+**New to Python data work**<br>
 [NumPy_Introduction](https://github.com/ehcastroh-teach/NumPy_Introduction) → [Pandas_Data_Analysis](https://github.com/ehcastroh-teach/Pandas_Data_Analysis) → [Linear_Regression](https://github.com/ehcastroh-teach/Linear_Regression) → [Logistic_Regression](https://github.com/ehcastroh-teach/Logistic_Regression) → [Precision_Recall](https://github.com/ehcastroh-teach/Precision_Recall) → [Ensemble_Models](https://github.com/ehcastroh-teach/Ensemble_Models)
 
-**Deep learning frameworks**
+**Deep learning frameworks**<br>
 [PyTorch_Introduction](https://github.com/ehcastroh-teach/PyTorch_Introduction) → [TensorFlow_Introduction](https://github.com/ehcastroh-teach/TensorFlow_Introduction) → [Ludwig_Regression_and_Classification](https://github.com/ehcastroh-teach/Ludwig_Regression_and_Classification) → [Ludwig_Regularization_and_Crossvalidation](https://github.com/ehcastroh-teach/Ludwig_Regularization_and_Crossvalidation)
 
-**Language models and local inference**
+**Language models and local inference**<br>
 [Tokenization_Text_to_Numbers](https://github.com/ehcastroh-teach/Tokenization_Text_to_Numbers) → [Local_Llama](https://github.com/ehcastroh-teach/Local_Llama) → [Herdr_AI_Dev_Environment](https://github.com/ehcastroh-teach/Herdr_AI_Dev_Environment)
 
-**Learning R for data analysis**
+**Learning R for data analysis**<br>
 [Forecasting_Using_R](https://github.com/ehcastroh-teach/Forecasting_Using_R) → [Price_Prediction_Using_R](https://github.com/ehcastroh-teach/Price_Prediction_Using_R)
 
-**Practicing for an ML interview**
+**Practicing for an ML interview**<br>
 [Story_Based_E2E_Interview_Prep](https://github.com/ehcastroh-teach/Story_Based_E2E_Interview_Prep) → [Hypothesis_Based_E2E_Interview_Prep](https://github.com/ehcastroh-teach/Hypothesis_Based_E2E_Interview_Prep)
 
-**Telling stories with data**
+**Telling stories with data**<br>
 [Visualizations_and_Visual_Storytelling](https://github.com/ehcastroh-teach/Visualizations_and_Visual_Storytelling) → [Visual_Types_and_Data_Visualization](https://github.com/ehcastroh-teach/Visual_Types_and_Data_Visualization) → [Radial_Plots_for_Matplotlib](https://github.com/ehcastroh-teach/Radial_Plots_for_Matplotlib)
 
 The [full index](https://github.com/ehcastroh-teach/START_HERE#index) lists every repository with its level, prerequisites, and keywords.
